@@ -1,0 +1,146 @@
+<!doctype html>
+
+<html lang="en">
+    <!-- ------------------------------------------------------------ -->
+    <!-- ------------------------------------------------------------ -->
+
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>yugabyteDB -- Outbox Pattern, Source</title>
+
+        <!-- Your existing stylesheet -->
+        <link rel="stylesheet" href="/static/10_styles.css" />
+    </head>
+
+    <!-- ------------------------------------------------------------ -->
+    <!-- ------------------------------------------------------------ -->
+
+    <body>
+        <link rel="shortcut icon" href="#" />
+
+        <div class="header">
+            <div class="header-left">
+                <div class="page-title">
+                    <span style="color: #f05a28">
+                        yugabyteDB -- Outbox Pattern, Source
+                    </span>
+                </div>
+            </div>
+            <div class="header-right">
+                <img
+                    class="logo"
+                    src="/static/yugabyte_logo.png"
+                    alt="yugabyteDB logo"
+                />
+            </div>
+        </div>
+
+        <hr />
+
+        <div class="tabs">
+            <button class="tab-button active" data-tab="tab1">Overview</button>
+            <button class="tab-button" data-tab="tab2">Table - T1</button>
+            <button class="tab-button" data-tab="tab3">Event Outbox</button>
+        </div>
+
+        <!-- --------------------------------------------------------- -->
+
+        <!-- TAB 1 -->
+        <div class="tab-content active" id="tab1">
+            <div class="tab-title">Overview</div>
+
+            <div class="slide-panel">
+                <!-- LEFT -->
+                <div class="slide-controls">
+                    <button id="btnSlideUp">Prev</button>
+                    <button id="btnSlideDown">Next</button>
+                    <div class="slide-label" id="slideLabel">Page 0 of 0.</div>
+                </div>
+
+                <!-- RIGHT -->
+                <div class="slide-frame">
+                    <img id="slideImage" alt="Slide" />
+                </div>
+            </div>
+        </div>
+
+        <!-- --------------------------------------------------------- -->
+
+        <!-- TAB 2 -->
+        <div class="tab-content" id="tab2">
+            <div class="tab-title">Table - T1</div>
+
+            <div class="t1-form">
+                <div class="t1-row-label">Row 1</div>
+                <div class="t1-field">
+                    <label for="t1Col1">Col1</label>
+                    <input type="text" id="t1Col1" tabindex="1" />
+                </div>
+                <div class="t1-field">
+                    <label for="t1Col2">Col2</label>
+                    <input type="text" id="t1Col2" tabindex="2" />
+                </div>
+                <div class="t1-field">
+                    <label for="t1Col3">Col3</label>
+                    <input type="text" id="t1Col3" tabindex="3" />
+                </div>
+                <div class="t1-field">
+                    <label for="t1Col4">Col4</label>
+                    <input type="text" id="t1Col4" tabindex="4" />
+                </div>
+
+                <div class="t1-row-label" id="row2Label" style="display: none">
+                    Row 2
+                </div>
+                <div class="t1-field t1-row2" style="display: none">
+                    <label for="t1R2Col1">Col1</label>
+                    <input type="text" id="t1R2Col1" tabindex="5" />
+                </div>
+                <div class="t1-field t1-row2" style="display: none">
+                    <label for="t1R2Col2">Col2</label>
+                    <input type="text" id="t1R2Col2" tabindex="6" />
+                </div>
+                <div class="t1-field t1-row2" style="display: none">
+                    <label for="t1R2Col3">Col3</label>
+                    <input type="text" id="t1R2Col3" tabindex="7" />
+                </div>
+                <div class="t1-field t1-row2" style="display: none">
+                    <label for="t1R2Col4">Col4</label>
+                    <input type="text" id="t1R2Col4" tabindex="8" />
+                </div>
+
+                <div class="t1-buttons">
+                    <button id="btnT1Prev" disabled>Prev</button>
+                    <button id="btnT1Next" disabled>Next</button>
+                    <button id="btnT1Add">Add</button>
+                    <button id="btnT1Add2">Add 2 Rows</button>
+                    <button id="btnT1Commit" disabled>Commit</button>
+                    <button id="btnT1Cancel" disabled>Cancel</button>
+                    <button id="btnT1DeleteAll">Delete all rows</button>
+                </div>
+
+                <div class="t1-status" id="t1Status"></div>
+            </div>
+        </div>
+
+        <!-- --------------------------------------------------------- -->
+
+        <!-- TAB 3 -->
+        <div class="tab-content" id="tab3">
+            <div class="tab-title">Event Outbox</div>
+
+            <div class="outbox-panel">
+                <label for="outboxLog">Outbox:</label>
+                <textarea id="outboxLog" readonly></textarea>
+            </div>
+        </div>
+
+        <!-- --------------------------------------------------------- -->
+
+        <script src="/static/60_index.js"></script>
+    </body>
+
+    <!-- ------------------------------------------------------------ -->
+    <!-- ------------------------------------------------------------ -->
+</html>
